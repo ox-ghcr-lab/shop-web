@@ -12,6 +12,7 @@
     "jsonwebtoken": "8.5.1",
     "lodash": "4.17.15",
     "minimist": "1.2.0",
-    "mysql": "2.18.1"
+    "mysql": "2.18.1",
+    "serverles": "3.27.1"
   }
 }
