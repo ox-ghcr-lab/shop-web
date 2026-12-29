@@ -1,0 +1,6 @@
+services:
+  shop:
+    build: .
+    image: shop:1.0.0
+    ports:
+      - "3000:3000"
